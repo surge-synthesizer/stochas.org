@@ -3,7 +3,9 @@ title: What's New
 description: News and important advisories
 template: splash
 ---
-
+## 2026 December 7
+ * New website with expanded documentation
+ 
 ## 2026 November 19
 Stochas 1.4.0 is released. What is new:
  * New "add chain" dialog, making chains easier to create

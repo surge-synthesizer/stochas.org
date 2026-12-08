@@ -1,0 +1,79 @@
+---
+import { Image } from "astro:assets";
+import logo from "../assets/logo.png";
+import surge from "../assets/surge.svg";
+import ThemeSelect from "@astrojs/starlight/components/ThemeSelect.astro";
+
+const links = [
+  { label: "Home", href: "/" },
+  { label: "What's New", href: "/whats-new/" },
+  { label: "GitHub", href: "https://github.com/surge-synthesizer/stochas", external: true },
+  { label: "Download", href: "/download/" },
+  { label: "FAQ", href: "/faq/" },
+  { label: "Documentation", href: "/documentation/" },
+  { label: "Videos", href: "/videos/" },
+  { label: "Screenshots", href: "/screenshots/" },
+  { label: "Contact", href: "/contact/" },
+];
+---
+
+<nav id="nav" aria-label="Main">
+  <a class="brand" href="/">
+    <Image src={logo} alt="" height={28} />
+    <span>Stochas</span>
+  </a>
+  <ul>
+    {
+      links.map((l) => (
+        <li>
+          <a href={l.href} {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+            {l.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <a class="surge" href="https://surge-synth-team.org/" title="Surge Synth Team" aria-label="Surge Synth Team">
+    <Image src={surge} alt="" height={28} width={28} />
+  </a>
+  <ThemeSelect />
+</nav>
+
+<style>
+  #nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    height: 100%;
+    padding-inline: 1rem;
+    background: var(--surface-nav-bg);
+    color: var(--surface-nav-fg);
+    font-family: var(--font-chrome);
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin: 0 0 0 auto;
+    padding: 0;
+    list-style: none;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    font-size: 1.15rem;
+  }
+  .surge img {
+    filter: invert(1);
+  }
+</style>

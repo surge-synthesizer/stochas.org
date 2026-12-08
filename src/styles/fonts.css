@@ -1,0 +1,46 @@
+/* Typefaces shared with surge-synth-team.org: Lato for content, Blinker for
+   the navigation bar. Both are self-hosted. */
+
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-Regular.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-Italic.woff") format("woff");
+  font-style: italic;
+  font-weight: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Blinker";
+  src: url("/fonts/Blinker-300.woff2") format("woff2");
+  font-weight: 300;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Blinker";
+  src: url("/fonts/Blinker-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Blinker";
+  src: url("/fonts/Blinker-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Blinker";
+  src: url("/fonts/Blinker-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: block;
+}
